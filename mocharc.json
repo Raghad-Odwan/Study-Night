@@ -1,0 +1,4 @@
+{
+  "loader": "esmock",
+  "spec": "test/*.js"
+}

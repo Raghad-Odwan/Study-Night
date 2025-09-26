@@ -1,0 +1,82 @@
+/* General Styling */
+@import "./home.css";
+@import "./form.css";
+@import "./navigationMenu.css";
+@import "./about.css";
+@import "./flipcard.css";
+
+li {
+  list-style: none;
+}
+
+body {
+  display: flex;
+  flex-direction: row;
+  font-family: "Inter", sans-serif;
+}
+
+main {
+  width: 100%;
+  padding: 5%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.notVisible {
+  display: none;
+}
+
+button {
+  border: none;
+  background-color: #45e9f5;
+  color: rgb(66, 3, 3);
+  text-transform: uppercase;
+  padding: 10px;
+  font-weight: bold;
+  border-radius: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  body {
+    flex-direction: row;
+  }
+}
+
+li {
+  list-style: none;
+}
+
+body {
+  display: flex;
+  flex-direction: row;
+  font-family: "Inter", sans-serif;
+}
+
+main {
+  width: 100%;
+  padding: 5%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.notVisible {
+  display: none;
+}
+
+button {
+  border: none;
+  background-color: #45e9f5;
+  color: white;
+  text-transform: uppercase;
+  padding: 10px;
+  font-weight: bold;
+  border-radius: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  body {
+    flex-direction: row;
+  }
+}
